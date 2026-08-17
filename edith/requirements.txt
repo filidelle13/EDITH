@@ -1,0 +1,8 @@
+google-generativeai
+SpeechRecognition
+python-dotenv
+PyQt5
+sounddevice
+numpy
+requests
+pyautogui
