@@ -140,4 +140,4 @@ class VoiceEngine:
         return any(t in text for t in
                    ["edith", "edit", "ehi edith", "ehi edit",
                     "hey edith", "hey edit", "ok edith", "ok edit",
-                    "ciao edith", "ciao edit"])
+                    "ciao edith", "ciao edit", "sveglia edith", "sveglia edit"])
